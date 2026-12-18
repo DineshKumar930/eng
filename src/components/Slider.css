@@ -1,0 +1,26 @@
+.slider { padding-bottom: 32px; }
+.slider .swiper-pagination-bullet-active { background: var(--primary); }
+.slider__card {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 26px;
+  box-shadow: var(--shadow-sm);
+  min-height: 180px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.slider__tag {
+  align-self: flex-start;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--orange);
+  background: var(--orange-soft);
+  padding: 4px 10px;
+  border-radius: 999px;
+}
+.slider__card h4 { font-size: 1.05rem; }
+.slider__card p { color: var(--muted); font-size: 0.9rem; }

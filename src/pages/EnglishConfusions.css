@@ -1,0 +1,349 @@
+
+.confusion-page {
+  background: #f5f8fc;
+  min-height: 80vh;
+  padding: 65px 0 75px;
+}
+
+.confusion-container {
+  width: min(1120px, calc(100% - 40px));
+  margin: 0 auto;
+}
+
+/* Heading */
+
+.confusion-heading {
+  text-align: center;
+  max-width: 720px;
+  margin: 0 auto 32px;
+}
+
+.confusion-eyebrow {
+  display: inline-block;
+  color: #245da8;
+  background: #e8f1ff;
+  padding: 7px 13px;
+  border-radius: 30px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.1px;
+}
+
+.confusion-heading h1 {
+  color: #172b4d;
+  font-size: clamp(30px, 4vw, 43px);
+  font-weight: 750;
+  letter-spacing: -1.2px;
+  margin: 17px 0 10px;
+}
+
+.confusion-heading p {
+  color: #64748b;
+  font-size: 15px;
+  line-height: 1.8;
+  margin: 0;
+}
+
+/* Search */
+
+.confusion-search {
+  max-width: 550px;
+  height: 54px;
+  margin: 0 auto 55px;
+  padding: 0 17px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  color: #64748b;
+  transition: border-color 0.25s, box-shadow 0.25s;
+}
+
+.confusion-search:focus-within {
+  border-color: #245da8;
+  box-shadow: 0 0 0 3px rgba(36, 93, 168, 0.09);
+}
+
+.confusion-search input {
+  flex: 1;
+  min-width: 0;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #172b4d;
+  font-size: 14px;
+  font-family: inherit;
+}
+
+.confusion-search input::placeholder {
+  color: #94a3b8;
+}
+
+.confusion-search button {
+  border: none;
+  background: transparent;
+  color: #245da8;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* List Heading */
+
+.confusion-list-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.confusion-list-heading h2 {
+  color: #172b4d;
+  font-size: 21px;
+  margin: 0 0 5px;
+}
+
+.confusion-list-heading p {
+  color: #64748b;
+  font-size: 13px;
+  margin: 0;
+}
+
+.confusion-total {
+  white-space: nowrap;
+  color: #245da8;
+  background: #e8f1ff;
+  padding: 8px 13px;
+  border-radius: 7px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+/* Grid */
+
+.confusion-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 17px;
+}
+
+/* Cards */
+
+.confusion-card {
+  display: flex;
+  flex-direction: column;
+  min-height: 158px;
+  padding: 21px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  text-decoration: none;
+  transition:
+    transform 0.25s ease,
+    border-color 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.confusion-card:hover {
+  transform: translateY(-4px);
+  border-color: #b8d0f1;
+  box-shadow: 0 10px 28px rgba(31, 65, 110, 0.08);
+}
+
+.confusion-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.confusion-card-top h3 {
+  color: #245da8;
+  font-size: 25px;
+  font-weight: 750;
+  letter-spacing: 0.5px;
+  margin: 0;
+}
+
+.confusion-card-icon {
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  background: #f0f5fc;
+  border-radius: 8px;
+  color: #245da8;
+  transition: background 0.25s, color 0.25s;
+}
+
+.confusion-card:hover .confusion-card-icon {
+  background: #245da8;
+  color: #ffffff;
+}
+
+.confusion-card > p {
+  color: #64748b;
+  font-size: 13px;
+  line-height: 1.7;
+  margin: 10px 0 19px;
+}
+
+.confusion-card-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: auto;
+  padding-top: 12px;
+  border-top: 1px solid #edf1f6;
+}
+
+.confusion-card-bottom > span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #64748b;
+  font-size: 12px;
+}
+
+.confusion-card-bottom .confusion-learn {
+  color: #245da8;
+  font-weight: 650;
+}
+
+/* Empty Search */
+
+.confusion-empty {
+  grid-column: 1 / -1;
+  text-align: center;
+  padding: 55px 20px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  color: #64748b;
+}
+
+.confusion-empty h3 {
+  color: #172b4d;
+  margin: 12px 0 5px;
+}
+
+.confusion-empty p {
+  font-size: 13px;
+  margin: 0;
+}
+
+/* Bottom Note */
+
+.confusion-note {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 11px;
+  margin-top: 35px;
+  padding: 18px;
+  background: #eaf2fc;
+  border: 1px solid #dce9f8;
+  border-radius: 10px;
+  color: #245da8;
+}
+
+.confusion-note p {
+  color: #475569;
+  font-size: 13px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Tablet */
+
+@media (max-width: 850px) {
+  .confusion-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .confusion-page {
+    padding: 50px 0 60px;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 560px) {
+  .confusion-page {
+    padding: 38px 0 50px;
+  }
+
+  .confusion-container {
+    width: calc(100% - 30px);
+  }
+
+  .confusion-heading {
+    margin-bottom: 25px;
+  }
+
+  .confusion-heading h1 {
+    font-size: 30px;
+  }
+
+  .confusion-heading p {
+    font-size: 13px;
+  }
+
+  .confusion-search {
+    margin-bottom: 38px;
+    height: 49px;
+  }
+
+  .confusion-list-heading {
+    align-items: flex-start;
+  }
+
+  .confusion-list-heading h2 {
+    font-size: 18px;
+  }
+
+  .confusion-list-heading p {
+    font-size: 11px;
+    line-height: 1.6;
+  }
+
+  .confusion-total {
+    font-size: 10px;
+    padding: 7px 9px;
+  }
+
+  .confusion-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .confusion-card {
+    min-height: 145px;
+    padding: 18px;
+  }
+
+  .confusion-card-top h3 {
+    font-size: 23px;
+  }
+
+  .confusion-note {
+    align-items: flex-start;
+    padding: 14px;
+  }
+
+  .confusion-note p {
+    font-size: 12px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .confusion-card,
+  .confusion-card-icon,
+  .confusion-search {
+    transition: none;
+  }
+}

@@ -1,0 +1,1243 @@
+
+/* =====================================
+   COMMON DAY LESSON DESIGN
+===================================== */
+
+.lesson-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 300px;
+  gap: 44px;
+  align-items: start;
+}
+
+.lesson-content h2 {
+  font-size: 1.25rem;
+  margin: 28px 0 12px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--border);
+}
+
+.lesson-content h2:first-of-type {
+  margin-top: 0;
+}
+
+.lesson-content p {
+  color: var(--muted);
+  margin-bottom: 10px;
+}
+
+.lesson-hindi {
+  background: var(--orange-soft);
+  border-left: 4px solid var(--orange);
+  padding: 12px 16px;
+  border-radius: 8px;
+  color: var(--text) !important;
+  font-weight: 500;
+}
+
+.lesson-goals,
+.lesson-rules,
+.lesson-mistakes,
+.lesson-practice {
+  padding-left: 22px;
+  color: var(--muted);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.lesson-goals li::marker,
+.lesson-rules li::marker,
+.lesson-mistakes li::marker {
+  color: var(--primary);
+}
+
+.lesson-examples {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.lesson-example {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 14px 16px;
+  box-shadow: var(--shadow-sm);
+}
+
+.lesson-example__hi {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.lesson-example__en {
+  color: var(--navy);
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+.lesson-note {
+  margin-top: 24px;
+  background: var(--sky);
+  border-left: 4px solid var(--primary);
+  padding: 14px 16px;
+  border-radius: 8px;
+  color: var(--text);
+  font-size: 0.94rem;
+}
+
+.lesson-uses {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+}
+
+.lesson-use {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 14px;
+  box-shadow: var(--shadow-sm);
+}
+
+.lesson-use strong {
+  color: var(--primary);
+  font-size: 0.85rem;
+  display: block;
+  margin-bottom: 6px;
+}
+
+.lesson-use p {
+  color: var(--text);
+  font-size: 0.94rem;
+}
+
+.lesson-nav {
+  display: flex;
+  justify-content: space-between;
+  gap: 14px;
+  margin-top: 36px;
+  flex-wrap: wrap;
+}
+
+.lesson-sidebar {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 22px;
+  box-shadow: var(--shadow-sm);
+  position: sticky;
+  top: 100px;
+}
+
+.lesson-sidebar h3 {
+  font-size: 1rem;
+  margin-bottom: 14px;
+}
+
+.lesson-sidebar__list {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.lesson-sidebar__link {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  font-size: 0.88rem;
+  color: var(--muted);
+  transition: background 0.2s, color 0.2s;
+}
+
+.lesson-sidebar__link span {
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--primary);
+}
+
+.lesson-sidebar__link:hover,
+.lesson-sidebar__link.active {
+  background: var(--sky);
+  color: var(--navy);
+}
+
+.not-found {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.not-found h2 {
+  margin-bottom: 16px;
+}
+
+
+/* =====================================
+   CONFUSION DETAIL PAGE
+   Standard White + Blue Theme
+===================================== */
+
+.confusion-detail-page {
+  background: #f5f8fc;
+  min-height: 100vh;
+  color: #172b4d;
+}
+
+.confusion-detail-container {
+  width: min(1120px, calc(100% - 40px));
+  margin: 0 auto;
+}
+
+
+/* Hero */
+
+.confusion-detail-hero {
+  background: linear-gradient(135deg, #ffffff 0%, #edf4fd 100%);
+  padding: 45px 0 48px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.confusion-back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: #64748b;
+  font-size: 13px;
+  text-decoration: none;
+  margin-bottom: 30px;
+  transition: color 0.2s;
+}
+
+.confusion-back-link:hover {
+  color: #245da8;
+}
+
+.confusion-detail-eyebrow {
+  display: block;
+  color: #245da8;
+  font-size: 11px;
+  font-weight: 750;
+  letter-spacing: 1.2px;
+  margin-bottom: 13px;
+  text-transform: uppercase;
+}
+
+.confusion-detail-hero h1 {
+  color: #172b4d;
+  font-size: clamp(32px, 5vw, 48px);
+  font-weight: 800;
+  letter-spacing: -1.3px;
+  margin: 0 0 12px;
+}
+
+.confusion-detail-hero > div > p {
+  color: #64748b;
+  font-size: 16px;
+  line-height: 1.8;
+  max-width: 680px;
+  margin: 0;
+}
+
+.confusion-hero-meta {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-top: 24px;
+}
+
+.confusion-hero-meta span {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #526780;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+
+/* Main Layout */
+
+.confusion-detail-section {
+  padding: 45px 0 75px;
+}
+
+.confusion-detail-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 285px;
+  gap: 35px;
+  align-items: start;
+}
+
+.confusion-lesson-main {
+  min-width: 0;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  padding: 30px;
+  box-shadow: 0 5px 22px rgba(31, 65, 110, 0.035);
+}
+
+.confusion-lesson-block {
+  margin-bottom: 35px;
+}
+
+.confusion-section-heading {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  margin-bottom: 17px;
+}
+
+.confusion-section-icon {
+  flex-shrink: 0;
+  width: 40px;
+  height: 40px;
+  display: grid;
+  place-items: center;
+  border-radius: 10px;
+  background: #edf4fd;
+  color: #245da8;
+}
+
+.confusion-section-heading h2 {
+  color: #172b4d;
+  font-size: 19px;
+  font-weight: 750;
+  margin: 0 0 4px;
+}
+
+.confusion-section-heading p {
+  color: #94a3b8;
+  font-size: 12px;
+  margin: 0;
+}
+
+.confusion-intro-text {
+  color: #526174;
+  font-size: 14px;
+  line-height: 1.9;
+  margin: 0;
+}
+
+
+/* Hindi Meaning */
+
+.confusion-meaning-box {
+  padding: 21px;
+  background: #f0f5fc;
+  border: 1px solid #dce8f7;
+  border-radius: 11px;
+  margin-bottom: 38px;
+}
+
+.confusion-small-label {
+  color: #245da8;
+  font-size: 10px;
+  font-weight: 750;
+  letter-spacing: 1px;
+}
+
+.confusion-meaning-box h2 {
+  color: #172b4d;
+  font-size: 22px;
+  margin: 9px 0;
+}
+
+.confusion-meaning-box p {
+  color: #64748b;
+  font-size: 13px;
+  line-height: 1.8;
+  margin: 0;
+}
+
+
+/* Uses */
+
+.confusion-uses-list {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+
+.confusion-use-card {
+  display: flex;
+  gap: 15px;
+  padding: 17px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.confusion-use-card:hover {
+  border-color: #b9d0ee;
+  box-shadow: 0 5px 16px rgba(36, 93, 168, 0.05);
+}
+
+.confusion-use-number {
+  flex-shrink: 0;
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  background: #edf4fd;
+  color: #245da8;
+  font-size: 12px;
+  font-weight: 750;
+  border-radius: 8px;
+}
+
+.confusion-use-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.confusion-use-content h3 {
+  color: #245da8;
+  font-size: 15px;
+  font-weight: 700;
+  margin: 3px 0 12px;
+}
+
+.confusion-use-sentence {
+  padding: 12px 14px;
+  background: #f8fafc;
+  border-radius: 7px;
+}
+
+.confusion-use-sentence span {
+  display: block;
+  color: #94a3b8;
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.7px;
+  margin-bottom: 5px;
+}
+
+.confusion-use-sentence p {
+  color: #172b4d;
+  font-size: 15px;
+  font-weight: 650;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.confusion-use-hindi {
+  color: #64748b;
+  font-size: 13px;
+  line-height: 1.7;
+  margin: 9px 0 0;
+}
+
+.confusion-use-explanation {
+  color: #526174;
+  font-size: 13px;
+  line-height: 1.7;
+  margin: 8px 0 0;
+}
+
+
+/* Rules */
+
+.confusion-rules-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.confusion-rule {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.confusion-rule svg {
+  flex-shrink: 0;
+  color: #245da8;
+  margin-top: 3px;
+}
+
+.confusion-rule p {
+  color: #526174;
+  font-size: 14px;
+  line-height: 1.8;
+  margin: 0;
+}
+
+
+/* Real Life Examples */
+
+.confusion-real-examples {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.confusion-real-example {
+  padding: 15px;
+  border: 1px solid #e2e8f0;
+  border-radius: 9px;
+  background: #ffffff;
+}
+
+.confusion-real-example span {
+  color: #245da8;
+  font-size: 10px;
+  font-weight: 750;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+}
+
+.confusion-real-example p {
+  color: #172b4d;
+  font-size: 14px;
+  font-weight: 650;
+  line-height: 1.7;
+  margin: 8px 0;
+}
+
+.confusion-real-example small {
+  display: block;
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+
+/* Mistakes */
+
+.confusion-mistakes-list {
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+}
+
+.confusion-mistake {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 12px 14px;
+  background: #f8fafc;
+  border-radius: 8px;
+}
+
+.confusion-mistake svg {
+  flex-shrink: 0;
+  color: #64748b;
+  margin-top: 2px;
+}
+
+.confusion-mistake p {
+  color: #526174;
+  font-size: 13px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+
+/* Practice */
+
+.confusion-practice-box {
+  background: #f0f5fc;
+  border: 1px solid #dce8f7;
+  border-radius: 11px;
+  padding: 21px;
+  margin-top: 35px;
+}
+
+.confusion-practice-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #245da8;
+  margin-bottom: 17px;
+}
+
+.confusion-practice-heading h2 {
+  color: #172b4d;
+  font-size: 19px;
+  margin: 0 0 4px;
+}
+
+.confusion-practice-heading p {
+  color: #64748b;
+  font-size: 12px;
+  margin: 0;
+}
+
+.confusion-practice-box ol {
+  padding-left: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+  color: #526174;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.confusion-practice-box li::marker {
+  color: #245da8;
+  font-weight: 700;
+}
+
+.confusion-answer-note {
+  border-top: 1px solid #dce8f7;
+  padding-top: 14px;
+  margin-top: 15px;
+}
+
+.confusion-answer-note strong {
+  color: #245da8;
+  font-size: 12px;
+}
+
+.confusion-answer-note p {
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.7;
+  margin: 5px 0 0;
+}
+
+
+/* Final Tip */
+
+.confusion-final-tip {
+  display: flex;
+  align-items: flex-start;
+  gap: 11px;
+  padding: 16px;
+  margin-top: 22px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 9px;
+}
+
+.confusion-final-tip svg {
+  flex-shrink: 0;
+  color: #245da8;
+  margin-top: 2px;
+}
+
+.confusion-final-tip p {
+  color: #526174;
+  font-size: 13px;
+  line-height: 1.8;
+  margin: 0;
+}
+
+.confusion-final-tip strong {
+  color: #172b4d;
+}
+
+
+/* Navigation */
+
+.confusion-detail-navigation {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 35px;
+  padding-top: 23px;
+  border-top: 1px solid #e2e8f0;
+}
+
+.confusion-prev-button,
+.confusion-next-button {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 11px 14px;
+  border: 1px solid #dce5f0;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #245da8;
+  cursor: pointer;
+  text-decoration: none;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 650;
+  transition: background 0.2s, border-color 0.2s;
+}
+
+.confusion-prev-button:hover,
+.confusion-next-button:hover {
+  background: #edf4fd;
+  border-color: #b9d0ee;
+}
+
+.confusion-prev-button span,
+.confusion-next-button span {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.confusion-prev-button small,
+.confusion-next-button small {
+  color: #94a3b8;
+  font-size: 10px;
+  font-weight: 500;
+}
+
+
+/* Sidebar */
+
+.confusion-detail-sidebar {
+  position: sticky;
+  top: 100px;
+  display: flex;
+  flex-direction: column;
+  gap: 17px;
+}
+
+.confusion-sidebar-card {
+  padding: 21px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 11px;
+}
+
+.confusion-sidebar-card h3,
+.confusion-sidebar-tip h3 {
+  color: #172b4d;
+  font-size: 16px;
+  margin: 0 0 8px;
+}
+
+.confusion-sidebar-card > p {
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.7;
+  margin: 0 0 17px;
+}
+
+.confusion-sidebar-card ul {
+  display: flex;
+  flex-direction: column;
+}
+
+.confusion-sidebar-card li {
+  border-top: 1px solid #edf1f6;
+}
+
+.confusion-sidebar-card li a {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 0;
+  color: #526174;
+  font-size: 12px;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.confusion-sidebar-card li a:hover {
+  color: #245da8;
+}
+
+.confusion-sidebar-card li a svg {
+  flex-shrink: 0;
+}
+
+.confusion-sidebar-all {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 7px;
+  padding: 11px;
+  margin-top: 15px;
+  background: #edf4fd;
+  border-radius: 7px;
+  color: #245da8;
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background 0.2s;
+}
+
+.confusion-sidebar-all:hover {
+  background: #dceafb;
+}
+
+.confusion-sidebar-tip {
+  padding: 20px;
+  background: #edf4fd;
+  border: 1px solid #dce8f7;
+  border-radius: 11px;
+  color: #245da8;
+}
+
+.confusion-sidebar-tip h3 {
+  margin-top: 10px;
+}
+
+.confusion-sidebar-tip p {
+  color: #526174;
+  font-size: 12px;
+  line-height: 1.8;
+  margin: 0;
+}
+
+
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 1024px) {
+  .lesson-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .lesson-sidebar {
+    position: static;
+    order: -1;
+  }
+
+  .lesson-uses {
+    grid-template-columns: 1fr;
+  }
+
+  .confusion-detail-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .confusion-detail-sidebar {
+    position: static;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 650px) {
+  .confusion-detail-container {
+    width: calc(100% - 30px);
+  }
+
+  .confusion-detail-hero {
+    padding: 30px 0 35px;
+  }
+
+  .confusion-back-link {
+    margin-bottom: 23px;
+  }
+
+  .confusion-detail-hero h1 {
+    font-size: 34px;
+  }
+
+  .confusion-detail-hero > div > p {
+    font-size: 14px;
+  }
+
+  .confusion-detail-section {
+    padding: 25px 0 50px;
+  }
+
+  .confusion-lesson-main {
+    padding: 19px;
+  }
+
+  .confusion-section-heading h2 {
+    font-size: 17px;
+  }
+
+  .confusion-meaning-box {
+    padding: 17px;
+  }
+
+  .confusion-meaning-box h2 {
+    font-size: 19px;
+  }
+
+  .confusion-use-card {
+    gap: 10px;
+    padding: 13px;
+  }
+
+  .confusion-use-number {
+    width: 29px;
+    height: 29px;
+    font-size: 10px;
+  }
+
+  .confusion-real-examples {
+    grid-template-columns: 1fr;
+  }
+
+  .confusion-detail-sidebar {
+    grid-template-columns: 1fr;
+  }
+
+  .confusion-detail-navigation {
+    align-items: stretch;
+  }
+
+  .confusion-prev-button,
+  .confusion-next-button {
+    max-width: 48%;
+    font-size: 11px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .confusion-use-card,
+  .confusion-back-link,
+  .confusion-sidebar-all,
+  .confusion-prev-button,
+  .confusion-next-button {
+    transition: none;
+  }
+}
+
+/* Simple Hindi Confusion Lessons */
+
+.simple-confusion {
+  background: #f5f8fc;
+  padding: 35px 0 65px;
+  min-height: 100vh;
+}
+
+.simple-confusion-container {
+  width: min(900px, calc(100% - 32px));
+  margin: auto;
+}
+
+.simple-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #245da8;
+  text-decoration: none;
+  font-size: 13px;
+  margin-bottom: 25px;
+}
+
+.simple-confusion-header {
+  background: white;
+  padding: 30px;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  margin-bottom: 18px;
+}
+
+.simple-confusion-header > span {
+  color: #245da8;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.simple-confusion-header h1 {
+  color: #245da8;
+  font-size: 42px;
+  margin: 10px 0;
+}
+
+.simple-confusion-header h2 {
+  color: #172b4d;
+  font-size: 19px;
+  margin-bottom: 10px;
+}
+
+.simple-confusion-header p {
+  color: #64748b;
+  line-height: 1.8;
+  font-size: 14px;
+}
+
+.simple-meaning {
+  padding: 20px;
+  background: #eaf2fc;
+  border: 1px solid #dce8f7;
+  border-radius: 10px;
+  margin-bottom: 35px;
+}
+
+.simple-meaning h3 {
+  color: #245da8;
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+.simple-meaning p {
+  color: #334155;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.simple-uses > h2,
+.simple-subject-section > h2,
+.simple-mistakes > h2,
+.simple-practice > h2 {
+  color: #172b4d;
+  font-size: 21px;
+  margin-bottom: 8px;
+}
+
+.simple-subtitle {
+  color: #64748b;
+  font-size: 13px;
+  margin-bottom: 20px;
+}
+
+.simple-use-card {
+  display: flex;
+  gap: 15px;
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 11px;
+  padding: 20px;
+  margin-bottom: 14px;
+}
+
+.simple-use-number {
+  flex-shrink: 0;
+  background: #edf4fd;
+  color: #245da8;
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+}
+
+.simple-use-body {
+  flex: 1;
+  min-width: 0;
+}
+
+.simple-use-body h3 {
+  color: #245da8;
+  font-size: 16px;
+  margin-bottom: 12px;
+}
+
+.simple-rule {
+  background: #f0f5fc;
+  color: #334155;
+  padding: 11px 13px;
+  border-radius: 7px;
+  font-size: 13px;
+  margin-bottom: 12px;
+  line-height: 1.7;
+}
+
+.simple-example,
+.simple-hindi {
+  margin-bottom: 10px;
+}
+
+.simple-example span,
+.simple-hindi span {
+  color: #64748b;
+  font-size: 11px;
+  font-weight: 700;
+  display: block;
+  margin-bottom: 5px;
+}
+
+.simple-example p {
+  color: #172b4d;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.simple-hindi p {
+  color: #475569;
+  font-size: 14px;
+}
+
+.simple-explanation {
+  color: #64748b;
+  font-size: 13px;
+  line-height: 1.8;
+  margin: 8px 0;
+}
+
+.simple-extra-example {
+  border-top: 1px solid #edf1f6;
+  padding: 10px 0 0;
+  margin-top: 10px;
+}
+
+.simple-extra-example p {
+  color: #245da8;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.simple-extra-example span {
+  color: #64748b;
+  font-size: 13px;
+}
+
+.simple-subject-section,
+.simple-mistakes,
+.simple-practice {
+  margin-top: 35px;
+}
+
+.simple-subject-card {
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 9px;
+  padding: 16px;
+  margin-bottom: 10px;
+}
+
+.simple-subject-card strong {
+  color: #245da8;
+  font-size: 14px;
+}
+
+.simple-subject-card p {
+  color: #334155;
+  margin: 7px 0;
+  font-size: 13px;
+}
+
+.simple-subject-card span,
+.simple-subject-card small {
+  display: block;
+  margin-top: 5px;
+  color: #64748b;
+  font-size: 13px;
+}
+
+.simple-mistakes > div {
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 13px;
+  color: #475569;
+  font-size: 13px;
+  margin-bottom: 9px;
+  line-height: 1.7;
+}
+
+.simple-practice {
+  background: #eaf2fc;
+  border: 1px solid #dce8f7;
+  border-radius: 11px;
+  padding: 22px;
+}
+
+.simple-practice > p {
+  color: #64748b;
+  font-size: 13px;
+  margin-bottom: 15px;
+}
+
+.simple-question {
+  background: white;
+  border: 1px solid #e2e8f0;
+  padding: 14px;
+  border-radius: 8px;
+  margin-top: 10px;
+}
+
+.simple-question strong {
+  color: #245da8;
+  font-size: 12px;
+}
+
+.simple-question p {
+  color: #172b4d;
+  margin: 8px 0;
+  font-size: 14px;
+}
+
+.simple-question details {
+  border-top: 1px solid #edf1f6;
+  padding-top: 9px;
+  margin-top: 9px;
+}
+
+.simple-question summary {
+  color: #245da8;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.simple-question details p {
+  color: #334155;
+  font-weight: 600;
+}
+
+.simple-navigation {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 30px;
+}
+
+.simple-navigation button,
+.simple-navigation a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 16px;
+  background: white;
+  color: #245da8;
+  border: 1px solid #dce5f0;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.simple-navigation button:hover,
+.simple-navigation a:hover {
+  background: #edf4fd;
+}
+
+@media (max-width: 600px) {
+  .simple-confusion {
+    padding-top: 24px;
+  }
+
+  .simple-confusion-header {
+    padding: 21px;
+  }
+
+  .simple-confusion-header h1 {
+    font-size: 34px;
+  }
+
+  .simple-confusion-header h2 {
+    font-size: 17px;
+  }
+
+  .simple-use-card {
+    padding: 14px;
+    gap: 10px;
+  }
+
+  .simple-uses > h2,
+  .simple-subject-section > h2,
+  .simple-mistakes > h2,
+  .simple-practice > h2 {
+    font-size: 19px;
+  }
+
+  .simple-navigation button,
+  .simple-navigation a {
+    padding: 10px;
+    font-size: 11px;
+  }
+}

@@ -1,0 +1,117 @@
+
+.confusion-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: 21px;
+  background: #ffffff;
+  border: 1px solid #e5ebf2;
+  border-radius: 11px;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.confusion-card:hover {
+  border-color: #b8cce1;
+  transform: translateY(-2px);
+}
+
+.confusion-card__top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 17px;
+}
+
+.confusion-card__category {
+  color: #526b87;
+  background: #f1f5f9;
+  border-radius: 5px;
+  padding: 5px 8px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.confusion-card__word {
+  color: #2865a8;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.confusion-card h3 {
+  color: #172b45;
+  font-size: 18px;
+  line-height: 1.5;
+  font-weight: 650;
+  margin: 0 0 9px;
+}
+
+.confusion-card__description {
+  color: #64748b;
+  font-size: 13px;
+  line-height: 1.7;
+  margin: 0 0 17px;
+}
+
+.confusion-card__example {
+  background: #f8fafc;
+  border-left: 3px solid #8baed2;
+  border-radius: 0 6px 6px 0;
+  padding: 11px 13px;
+  margin-top: auto;
+}
+
+.confusion-card__example span {
+  display: block;
+  color: #718096;
+  font-size: 11px;
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+.confusion-card__example p {
+  color: #263b53;
+  font-size: 14px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.confusion-card__link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  color: #2865a8;
+  font-size: 13px;
+  font-weight: 650;
+  text-decoration: none;
+  border-top: 1px solid #edf1f5;
+  padding-top: 14px;
+  margin-top: 16px;
+  transition: color 0.2s ease;
+}
+
+.confusion-card__link:hover {
+  color: #174675;
+}
+
+@media (max-width: 600px) {
+  .confusion-card {
+    padding: 18px;
+  }
+
+  .confusion-card h3 {
+    font-size: 17px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .confusion-card,
+  .confusion-card__link {
+    transition: none;
+  }
+
+  .confusion-card:hover {
+    transform: none;
+  }
+}

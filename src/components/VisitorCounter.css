@@ -1,0 +1,21 @@
+.visitor {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 14px 20px;
+  box-shadow: var(--shadow-sm);
+}
+.visitor__icon {
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  background: var(--sky);
+  color: var(--primary);
+}
+.visitor__num { font-family: var(--font-head); font-weight: 800; font-size: 1.2rem; color: var(--navy); }
+.visitor__label { font-size: 0.78rem; color: var(--muted); }

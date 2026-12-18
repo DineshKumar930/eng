@@ -1,0 +1,157 @@
+
+.challenge-page {
+  background: #ffffff;
+  color: #263445;
+}
+
+/* Hero */
+.challenge-hero {
+  padding: 65px 20px 55px;
+  background: #f5f8fc;
+  border-bottom: 1px solid #e8edf3;
+  text-align: center;
+}
+
+.challenge-label {
+  display: inline-block;
+  padding: 7px 14px;
+  border-radius: 5px;
+  background: #e8f1ff;
+  color: #245da8;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.challenge-hero h1 {
+  max-width: 760px;
+  margin: 20px auto 14px;
+  font-size: clamp(28px, 4vw, 42px);
+  line-height: 1.35;
+  font-weight: 750;
+  color: #1f2937;
+}
+
+.challenge-hero h1 span {
+  color: #2864ad;
+}
+
+.challenge-hero p {
+  max-width: 650px;
+  margin: 0 auto;
+  color: #64748b;
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+.challenge-info {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px 25px;
+  margin-top: 25px;
+}
+
+.challenge-info span {
+  color: #475569;
+  font-size: 14px;
+}
+
+/* Lessons */
+.challenge-lessons {
+  padding: 55px 0 65px;
+}
+
+.challenge-section-heading {
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.challenge-section-heading > span {
+  color: #2864ad;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.challenge-section-heading h2 {
+  margin: 9px 0;
+  color: #1f2937;
+  font-size: 28px;
+}
+
+.challenge-section-heading p {
+  margin: 0;
+  color: #64748b;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+/* Day Cards */
+.days-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+/* Bottom note */
+.challenge-bottom-note {
+  max-width: 750px;
+  margin: 38px auto 0;
+  padding: 20px 22px;
+  background: #f5f8fc;
+  border: 1px solid #e6edf5;
+  border-radius: 9px;
+}
+
+.challenge-bottom-note strong {
+  display: block;
+  margin-bottom: 6px;
+  color: #263f60;
+  font-size: 16px;
+}
+
+.challenge-bottom-note p {
+  margin: 0;
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .days-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .challenge-hero {
+    padding: 45px 16px;
+  }
+
+  .challenge-hero h1 {
+    font-size: 29px;
+  }
+
+  .challenge-hero p {
+    font-size: 14px;
+  }
+
+  .challenge-info {
+    flex-direction: column;
+    align-items: center;
+    gap: 9px;
+  }
+
+  .challenge-lessons {
+    padding: 40px 0;
+  }
+
+  .challenge-section-heading h2 {
+    font-size: 23px;
+  }
+
+  .days-grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+}

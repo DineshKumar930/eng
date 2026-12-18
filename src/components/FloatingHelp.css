@@ -1,0 +1,23 @@
+.floating-help {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 18px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, var(--orange), #ffa562);
+  color: #fff;
+  font-weight: 600;
+  font-size: 0.9rem;
+  box-shadow: 0 12px 28px rgba(255, 138, 61, 0.36);
+  z-index: 90;
+  transition: transform 0.2s;
+}
+.floating-help:hover { transform: translateY(-2px); }
+@media (max-width: 560px) {
+  .floating-help span { display: none; }
+  .floating-help { padding: 12px; }
+  .scroll-top { bottom: 84px; }
+}
